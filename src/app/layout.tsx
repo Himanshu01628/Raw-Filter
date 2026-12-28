@@ -13,8 +13,21 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "NO FILTER | Raw Juice",
-  description: "The Raw Truth.",
+  title: "No Filter Juice | Fruit Juice Shop Concept",
+  description:
+    "Explore a fruit juice shop concept with flavor showcases, animated brand storytelling, product pages, and a sample shopping cart.",
+  openGraph: {
+    type: "website",
+    title: "No Filter Juice | Fruit Juice Shop Concept",
+    description:
+      "A Next.js fruit juice storefront prototype with product discovery and animated storytelling.",
+  },
+  twitter: {
+    card: "summary",
+    title: "No Filter Juice | Fruit Juice Shop Concept",
+    description:
+      "A fruit juice storefront prototype featuring flavor discovery and animated product stories.",
+  },
 };
 
 import Navbar from "@/components/Navbar";
